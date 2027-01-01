@@ -11,6 +11,9 @@ A small static website for `devmilanian.github.io`. Every route is an actual HTM
 | `/smurp-games/orbinit/` | Orbinit links |
 | `/smurp-games/orbinit/privacy-policy/` | Orbinit privacy policy |
 | `/smurp-games/orbinit/support/` | Support contact and common questions |
+| `/smurp-games/three-flags/` | Three Flags links |
+| `/smurp-games/three-flags/privacy-policy/` | Three Flags privacy policy |
+| `/smurp-games/three-flags/support/` | Three Flags support and common questions |
 | `/app-ads.txt` | AdMob publisher declaration at the hostname root |
 
 The former `/studio/…` URLs redirect to the corresponding `/smurp-games/…` pages.
@@ -20,7 +23,7 @@ The former `/studio/…` URLs redirect to the corresponding `/smurp-games/…` p
 Use Node.js 18 or later. No `npm install` is needed.
 
 1. Edit `site.config.json` for the studio name, GitHub owner, hostname, and public support email. `supportEmail` is set to the user-authorized public contact, `mungoman775@gmail.com`. Keep this field current when the public contact changes.
-2. Review and edit `content/orbinit-privacy.json`. Its initial content comes from the inspected app source; confirm the final deployed services, replay-retention and deletion behavior, and contact details before publishing.
+2. Review and edit `content/three-flags.json` for the Three Flags policy and FAQs or `content/orbinit-privacy.json` for Orbinit. Its initial content comes from the inspected app source; confirm the final deployed services, replay-retention and deletion behavior, and contact details before publishing.
 3. Build a draft locally:
 
    ```sh

@@ -1,0 +1,112 @@
+{
+  "updated": "2027-01-01",
+  "sections": [
+    {
+      "id": "about",
+      "title": "Who runs Three Flags",
+      "paragraphs": [
+        "Smurp Games operates Three Flags. We use player data to run matches, protect accounts, handle reports and verify purchases. We do not sell player data, show ads or track you across other companies’ apps and websites."
+      ]
+    },
+    {
+      "id": "captain",
+      "title": "Your captain",
+      "paragraphs": [
+        "Choose a captain name that does not reveal personal details. Other players can find your name and see your trophies, online status and battle availability. We store your name, account ID and a hash of your recovery code. The iOS app saves the code and preferences on your device."
+      ]
+    },
+    {
+      "id": "gameplay",
+      "title": "Matches and friends",
+      "paragraphs": [
+        "Our server saves decks, gates, cosmetics, moves, match times, queue waits, scores and results to run games, replay battles and maintain rankings. It stores friend requests, friendships and blocks. When you report a player, we record both account IDs, the time and the battle reference for review."
+      ]
+    },
+    {
+      "id": "connections",
+      "title": "Connections",
+      "paragraphs": [
+        "Our hosting providers process connection details such as your IP address to deliver the game and help keep it secure. The match server checks connection timing to detect disconnects. If you choose a different match server, its operator receives the data you send there."
+      ]
+    },
+    {
+      "id": "purchases",
+      "title": "Optional purchases",
+      "paragraphs": [
+        "Apple handles billing. We use an account token, product ID, Apple transaction IDs and ownership or revocation status to verify purchases, restore access and prevent duplicate claims. We do not receive your card details."
+      ]
+    },
+    {
+      "id": "controls",
+      "title": "Your controls",
+      "paragraphs": [
+        "Open Social to manage friends and blocks. In Harbor, open Settings → Account to sign out or delete your captain. Signing out clears the saved login for that server and keeps your account. To delete, finish any active battle, choose Delete and confirm."
+      ]
+    },
+    {
+      "id": "deletion",
+      "title": "What deletion removes",
+      "paragraphs": [
+        "We keep your account records until you delete your captain. Deletion removes your profile, recovery credential, saved deck, social links, personal history and reports by or against you from the live game database. We unlink your purchase token and keep Apple transaction IDs to prevent reuse. Deletion does not refund purchases or erase Apple’s records."
+      ]
+    },
+    {
+      "id": "retention",
+      "title": "What remains",
+      "paragraphs": [
+        "Other players keep their results. We replace your name and ID in their history and in replay records. Replay data, including deck and gate inputs, moves, timing and outcomes, has no scheduled expiry."
+      ]
+    },
+    {
+      "id": "website",
+      "title": "Website and support",
+      "paragraphs": [
+        "GitHub Pages hosts this website. GitHub may collect connection information such as your IP address when you visit. See https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement for details. We use no advertising or analytics scripts on these pages."
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Privacy requests",
+      "paragraphs": [
+        "Email Smurp Games at mungoman775@gmail.com to ask about your data, request access or correction, or withdraw consent. We use your email address and message to handle your request. Never send your recovery code."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "practice",
+      "Can I play offline?",
+      "Open Practice bay on the first screen to learn the controls without signing in. Ranked and friendly battles require two connected players."
+    ],
+    [
+      "restore-captain",
+      "How do I restore my captain?",
+      "Before signing out, open Harbor → Settings → Account → Show code. Save it privately. Anyone with the code can access your captain. On the sign-in screen, select the same match server, tap Restore and enter your code."
+    ],
+    [
+      "connection",
+      "What if I lose my connection?",
+      "Check your internet connection and the match server selected on the sign-in screen. Reconnect promptly if a battle drops. The battle clock keeps running. Avoid reinstalling until you have saved your recovery code."
+    ],
+    [
+      "restore-purchases",
+      "How do I restore purchases?",
+      "Use the Apple Account that made the purchase and sign in to the original captain. Open Shop → Restore purchases. If the item is still missing, tell us the item name and approximate purchase date. Apple handles billing and refund requests."
+    ],
+    [
+      "report",
+      "How do I report or block a captain?",
+      "Tap your captain name in Harbor. Under Recent battles, tap the flag beside a battle and confirm the report. To block a player, open Social, find the captain and choose Block. You can manage blocks under Social → Blocked."
+    ],
+    [
+      "delete",
+      "How do I delete my captain?",
+      "Finish any active battle, then open Harbor → Settings → Account → Delete and confirm. Deletion is permanent. Read Privacy before deleting to see which records remain."
+    ],
+    [
+      "refunds",
+      "How do I request a refund?",
+      "Apple handles refunds for App Store purchases. Visit https://reportaproblem.apple.com/ and follow the instructions."
+    ]
+  ]
+}
